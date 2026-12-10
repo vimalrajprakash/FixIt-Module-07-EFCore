@@ -1,0 +1,6 @@
+@FixIt.Module7_HostAddress = http://localhost:5127
+
+GET {{FixIt.Module7_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
